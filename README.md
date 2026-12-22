@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36723675/README.md)
 # Interacting disordered Majorana chains
 
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21722322.svg)](https://doi.org/10.5281/zenodo.21722322)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23392496.svg)](https://doi.org/10.5281/zenodo.23392496)
 
 How do disorder and interactions shape the phases of Majorana chains? These Python notebooks study the fully critical chain and the Majorana–Hubbard chain in symmetry classes BDI and D. They use parallel, self-consistent **inhomogeneous mean-field (MF)** calculations to map phase diagrams and **density-matrix renormalization group (DMRG)** calculations to benchmark entanglement entropy at selected points.
 
@@ -69,4 +69,4 @@ In the runtime notebook, `L` counts complex-fermion sites and `N = 2*L` counts M
 
 If you use the code or data, please cite the archived software.
 
-Shapiro, Dmitriy S., Karcher, Jonas F., and Mirlin, Alexander D. (2026). *Mean-Field and DMRG Simulation Archive for Disordered Interacting Majorana Chains* (v2). Zenodo. [doi:10.5281/zenodo.21722322](https://doi.org/10.5281/zenodo.21722322)
+Shapiro, Dmitriy S., Karcher, Jonas F., and Mirlin, Alexander D. (2026). *Mean-Field and DMRG Simulation Archive for Disordered Interacting Majorana Chains* (v3). Zenodo. [doi:10.5281/zenodo.23392496](https://doi.org/10.5281/zenodo.23392496)
