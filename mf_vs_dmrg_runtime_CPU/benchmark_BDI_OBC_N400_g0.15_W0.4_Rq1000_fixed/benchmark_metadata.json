@@ -1,0 +1,80 @@
+{
+  "N": 400,
+  "seed": 12345,
+  "params": {
+    "t0": 0.5,
+    "delta0": 0.5,
+    "int_stagg": 1,
+    "mu0": -1.0,
+    "VY_to_UY_ratio": 1.0,
+    "T": 1.0,
+    "pbc": 0,
+    "trs": 0,
+    "W_ratio": 0.0,
+    "g": 0.15,
+    "W": 0.4,
+    "delta_mf": 0.001,
+    "fric": 0.5,
+    "mf_precision": 1e-09,
+    "jj_iter": 800,
+    "lx0": 1,
+    "lx1": 100,
+    "dlx": 1,
+    "Rq": 1000,
+    "dis_number_max": 1000,
+    "min_realizations_before_stop": 1000,
+    "central_tol": 0.001,
+    "se_tol": 0.001,
+    "max_consecutive_fail": 20
+  },
+  "dmrg_params": {
+    "mixer": true,
+    "max_sweeps": 20,
+    "combine": true,
+    "trunc_params": {
+      "chi_max": 100,
+      "svd_min": 1e-10
+    },
+    "max_E_err": 1e-10,
+    "verbose": 0
+  },
+  "timings": {
+    "DMRG": {
+      "solver": {
+        "cpu_s": 1479.775965401,
+        "wall_s": 1480.1291382536292
+      },
+      "entropy": {
+        "cpu_s": 4.363706101999924,
+        "wall_s": 4.288462210446596
+      },
+      "total_cpu_s": 1484.1396715029998,
+      "total_wall_s": 1484.4176004640758
+    },
+    "MF": {
+      "solver": {
+        "cpu_s": 23.54084111200001,
+        "wall_s": 23.54286803305149
+      },
+      "entropy": {
+        "cpu_s": 0.3427399220000211,
+        "wall_s": 0.34282147511839867
+      },
+      "total_cpu_s": 23.88358103400003,
+      "total_wall_s": 23.88568950816989
+    }
+  },
+  "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.39",
+  "numpy": "1.26.4",
+  "tenpy": "1.0.4",
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null,
+      "num_threads": 1
+    }
+  ]
+}
